@@ -20,3 +20,10 @@ Before closing, Grace reviews the day. One delivery time was promised too quickl
 
 ### Business Requirement
 We create a software that helps manage orders, inventory, pickups, and deliveries for Grace's flower shop, reducing mix-ups and missed promises.
+
+### Use Cases
+* UC1: Input Orders
+* UC2: See scheduled deliveries
+* UC3: Review available inventory
+* UC4: Review pickup orders
+* UC5: Review delivery orders
