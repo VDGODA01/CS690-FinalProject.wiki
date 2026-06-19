@@ -29,6 +29,8 @@ We create a software that helps manage orders, inventory, pickups, and deliverie
   * [FR4: Capture customer name](https://github.com/VDGODA01/CS690-FinalProject/issues/4)
   * [FR5: Capture occasion details](https://github.com/VDGODA01/CS690-FinalProject/issues/5)
 * UC2: See scheduled deliveries
+  * [FR1: Display number of scheduled deliveries](https://github.com/VDGODA01/CS690-FinalProject/issues/6)
+  * [FR2: Display delivery details for each stop](https://github.com/VDGODA01/CS690-FinalProject/issues/7)
 * UC3: Review available inventory
 * UC4: Review pickup orders
 * UC5: Review delivery orders
