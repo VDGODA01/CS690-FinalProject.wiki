@@ -23,6 +23,11 @@ We create a software that helps manage orders, inventory, pickups, and deliverie
 
 ### Use Cases
 * UC1: Input Orders
+  * [FR1: Display menu items](https://github.com/VDGODA01/CS690-FinalProject/issues/1)
+  * [FR2: Show pricing](https://github.com/VDGODA01/CS690-FinalProject/issues?q=is%3Aissue%20state%3Aopen%20label%3A%22Medium%20Priority%22)
+  * [FR3: Select menu item](https://github.com/VDGODA01/CS690-FinalProject/issues/3)
+  * [FR4: Capture customer name](https://github.com/VDGODA01/CS690-FinalProject/issues/4)
+  * [FR5: Capture occasion details](https://github.com/VDGODA01/CS690-FinalProject/issues/5)
 * UC2: See scheduled deliveries
 * UC3: Review available inventory
 * UC4: Review pickup orders
