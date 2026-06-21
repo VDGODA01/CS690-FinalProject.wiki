@@ -42,4 +42,9 @@ We create a software that helps manage orders, inventory, pickups, and deliverie
   * [FR2: Flag incomplete addresses](https://github.com/VDGODA01/CS690-FinalProject/issues/13)
 
 ## Non-Functional Requirements
-- [NFR: Data Integrity](https://github.com/VDGODA01/CS690-FinalProject/issues/14)
+* [NFR: Data Integrity](https://github.com/VDGODA01/CS690-FinalProject/issues/14)
+
+## Constraints
+* The UI will be console-based
+* You have to use dotnet latest version (10 currently)
+
