@@ -19,7 +19,7 @@ A delivery driver calls because the address on an order is missing the apartment
 Before closing, Grace reviews the day. One delivery time was promised too quickly, flowers ran low during a custom order, a pickup was confusing, and a delivery address was incomplete. “We need a simple way to manage orders, flower inventory, pickups, and deliveries,” she thinks.
 
 ### Business Requirement
-We create a software that helps manage orders, inventory, pickups, and deliveries for Grace's flower shop, reducing mix-ups and missed promises.
+We create a software that helps manage orders, inventory, pickups, and deliveries for Grace's flower shop, reducing mix-ups and frustrated customers.
 
 ### Use Cases
 * UC1: Input Orders
