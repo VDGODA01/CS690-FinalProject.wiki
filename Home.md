@@ -51,3 +51,13 @@ We create a software that helps manage orders, inventory, pickups, and deliverie
 ## Prototype
 * [View Prototype](https://github.com/VDGODA01/CS690-FinalProject/wiki/Prototype)
 
+## Prioritization
+Input Orders is prioritized first because every other use case needs the order data to exist before it can work. You can't review pickups, deliveries, or check inventory usage if no orders have been entered yet. This is a predecessor relationship — Input Orders has to come before everything else. Within Input Orders, selecting an item and capturing the customer's name were high priority because the order cannot be completed without that info.
+
+Review Available Inventory and Review Delivery Orders were also high priority because they prevent the biggest problems from Grace's day. Inventory tracking stops her from accepting an order she can't actually fulfill, and address checking stops a delivery driver from having to wait on a missing apartment number.
+
+See Scheduled Deliveries was also high priority since Grace needs to know her delivery load before she promises a time to a customer, which directly relates to the problem she ran into in the morning.
+
+Showing item prices was medium priority since it's helpful but not required to finish an order. Review Pickup Orders was medium priority. A pickup mix-up is annoying but doesn't cost as much time or money as an incomplete delivery.
+
+Capturing occasion details was low priority since it's just extra info, not something that blocks the order from being placed
