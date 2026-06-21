@@ -48,3 +48,6 @@ We create a software that helps manage orders, inventory, pickups, and deliverie
 * The UI will be console-based
 * You have to use dotnet latest version (10 currently)
 
+## Prototype
+* [View Prototype](https://github.com/VDGODA01/CS690-FinalProject/wiki/Prototype)
+
