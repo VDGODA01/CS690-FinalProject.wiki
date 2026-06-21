@@ -32,5 +32,7 @@ We create a software that helps manage orders, inventory, pickups, and deliverie
   * [FR1: Display number of scheduled deliveries](https://github.com/VDGODA01/CS690-FinalProject/issues/6)
   * [FR2: Display delivery details for each stop](https://github.com/VDGODA01/CS690-FinalProject/issues/7)
 * UC3: Review available inventory
+  * [FR1: Display current flower inventory](https://github.com/VDGODA01/CS690-FinalProject/issues/8)
+  * [FR2: Update flower inventory](https://github.com/VDGODA01/CS690-FinalProject/issues/9)
 * UC4: Review pickup orders
 * UC5: Review delivery orders
