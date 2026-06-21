@@ -60,4 +60,4 @@ See Scheduled Deliveries was also high priority since Grace needs to know her de
 
 Showing item prices was medium priority since it's helpful but not required to finish an order. Review Pickup Orders was medium priority. A pickup mix-up is annoying but doesn't cost as much time or money as an incomplete delivery.
 
-Capturing occasion details was low priority since it's just extra info, not something that blocks the order from being placed
+Capturing occasion details was low priority since it's just extra info, not something that blocks the order from being placed.
