@@ -23,23 +23,23 @@ We create a software that helps manage orders, inventory, pickups, and deliverie
 
 ### Use Cases
 * UC1: Input Orders
-  * [FR1: Display menu items](https://github.com/VDGODA01/CS690-FinalProject/issues/1)
-  * [FR2: Show pricing](https://github.com/VDGODA01/CS690-FinalProject/issues?q=is%3Aissue%20state%3Aopen%20label%3A%22Medium%20Priority%22)
-  * [FR3: Select menu item](https://github.com/VDGODA01/CS690-FinalProject/issues/3)
-  * [FR4: Capture customer name](https://github.com/VDGODA01/CS690-FinalProject/issues/4)
-  * [FR5: Capture occasion details](https://github.com/VDGODA01/CS690-FinalProject/issues/5)
+  * [FR 1.1: Display menu items](https://github.com/VDGODA01/CS690-FinalProject/issues/1)
+  * [FR 1.2: Show pricing](https://github.com/VDGODA01/CS690-FinalProject/issues?q=is%3Aissue%20state%3Aopen%20label%3A%22Medium%20Priority%22)
+  * [FR 1.3: Select menu item](https://github.com/VDGODA01/CS690-FinalProject/issues/3)
+  * [FR 1.4: Capture customer name](https://github.com/VDGODA01/CS690-FinalProject/issues/4)
+  * [FR 1.5: Capture occasion details](https://github.com/VDGODA01/CS690-FinalProject/issues/5)
 * UC2: See scheduled deliveries
-  * [FR1: Display number of scheduled deliveries](https://github.com/VDGODA01/CS690-FinalProject/issues/6)
-  * [FR2: Display delivery details for each stop](https://github.com/VDGODA01/CS690-FinalProject/issues/7)
+  * [FR 2.1: Display number of scheduled deliveries](https://github.com/VDGODA01/CS690-FinalProject/issues/6)
+  * [FR 2.2: Display delivery details for each stop](https://github.com/VDGODA01/CS690-FinalProject/issues/7)
 * UC3: Review available inventory
-  * [FR1: Display current flower inventory](https://github.com/VDGODA01/CS690-FinalProject/issues/8)
-  * [FR2: Update flower inventory](https://github.com/VDGODA01/CS690-FinalProject/issues/9)
+  * [FR 3.1: Display current flower inventory](https://github.com/VDGODA01/CS690-FinalProject/issues/8)
+  * [FR 3.2: Update flower inventory](https://github.com/VDGODA01/CS690-FinalProject/issues/9)
 * UC4: Review pickup orders
-  * [FR1: Display customer name on pickup order](https://github.com/VDGODA01/CS690-FinalProject/issues/10)
-  * [FR2: Display occasion details on pickup order](https://github.com/VDGODA01/CS690-FinalProject/issues/11)
+  * [FR 4.1: Display customer name on pickup order](https://github.com/VDGODA01/CS690-FinalProject/issues/10)
+  * [FR 4.2: Display occasion details on pickup order](https://github.com/VDGODA01/CS690-FinalProject/issues/11)
 * UC5: Review delivery orders
-  * [FR1: Display delivery address for each order](https://github.com/VDGODA01/CS690-FinalProject/issues/12)
-  * [FR2: Flag incomplete addresses](https://github.com/VDGODA01/CS690-FinalProject/issues/13)
+  * [FR 5.1: Display delivery address for each order](https://github.com/VDGODA01/CS690-FinalProject/issues/12)
+  * [FR 5.2: Flag incomplete addresses](https://github.com/VDGODA01/CS690-FinalProject/issues/13)
 
 ## Non-Functional Requirements
 * [NFR: Data Integrity](https://github.com/VDGODA01/CS690-FinalProject/issues/14)
