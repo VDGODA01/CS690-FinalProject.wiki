@@ -40,3 +40,6 @@ We create a software that helps manage orders, inventory, pickups, and deliverie
 * UC5: Review delivery orders
   * [FR1: Display delivery address for each order](https://github.com/VDGODA01/CS690-FinalProject/issues/12)
   * [FR2: Flag incomplete addresses](https://github.com/VDGODA01/CS690-FinalProject/issues/13)
+
+## Non-Functional Requirements
+- [NFR: Data Integrity](https://github.com/VDGODA01/CS690-FinalProject/issues/14)
