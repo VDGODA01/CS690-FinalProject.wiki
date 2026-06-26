@@ -11,3 +11,8 @@
 <img width="434" height="653" alt="Review Available Inventory Activity Diagram" src="https://github.com/user-attachments/assets/68a96426-a985-4f1c-8159-02c5a499b500" />
 
 ***
+### Diagram 4: Review Pickup Orders
+<img width="101" height="522" alt="Review Pickup Orders" src="https://github.com/user-attachments/assets/2cdd5b57-f27c-4299-93ed-4accecde22cd" />
+
+***
+### Diagram 5: Review Delivery Orders
