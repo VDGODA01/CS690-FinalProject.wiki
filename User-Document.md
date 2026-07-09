@@ -6,7 +6,7 @@ To launch the application, follow the steps in the [Deployment Document](https:/
 ### Main Menu
 When the app starts you will see the following options shown in the image below. Type the number corresponding to what you want to do and press Enter.
 
-<img width="454" height="328" alt="image" src="https://github.com/user-attachments/assets/964264ec-55cc-49dd-a15a-cf199030a51c" />
+<img width="237" height="208" alt="image" src="https://github.com/user-attachments/assets/2ed58aec-5f0d-44d0-bf8e-6cb92c020a78" />
 
 ***
 
