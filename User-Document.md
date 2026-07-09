@@ -33,3 +33,30 @@ The app will ask whether the order is for pickup or delivery. Type "Pickup" or "
 
 * If you type something other than Pickup or Delivery, the app will prompt you to try again.
 <img width="654" height="156" alt="image" src="https://github.com/user-attachments/assets/ca4c35fe-891c-48fc-9a65-fe513c4f3aa4" />
+
+***
+
+### How to See Scheduled Deliveries
+Select option 2 from the main menu to view all scheduled deliveries.
+
+The app will display the total number of scheduled deliveries followed by the details of each stop which consists of the customer name and delivery address.
+
+<img width="310" height="90" alt="image" src="https://github.com/user-attachments/assets/95d859d2-0a84-4df2-8294-6dfed82f5ce2" />
+
+If there are no delivery orders yet, the count will show 0 and no details will be displayed.
+
+<img width="255" height="64" alt="image" src="https://github.com/user-attachments/assets/4390cfb3-4dbe-45c8-916a-60c2b09fb6ec" />
+
+***
+
+### How to Review Pickup Orders
+Select option 4 from the main menu to view all pickup orders.
+
+The app will display each pickup order with the customer name and occasion details.
+
+<img width="273" height="55" alt="image" src="https://github.com/user-attachments/assets/f1c62eb7-a19c-40a0-9659-1e61978635e8" />
+
+If there are no pickup orders yet, the app will display "No pickup orders yet."
+
+<img width="164" height="58" alt="image" src="https://github.com/user-attachments/assets/0845a1de-b6a5-4198-a001-fd8cf30bb7a8" />
+
