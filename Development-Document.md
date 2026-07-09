@@ -34,7 +34,22 @@ ShowMainMenu()              Displays the main navigation menu
 ShowFlowerMenu()            Displays available flower items and prices
 HandleInputOrder()          Manages the full order input flow
 GetOrderType()              Handles pickup/delivery selection with input validation
+ShowScheduledDeliveries()   Displays all scheduled deliveries and stop details
+ShowPickupOrders()          Displays all pickup orders with customer and occasion details 
+
+   Class                                Purpose
+Order                       Represents a single customer order with properties and summary method
+OrderManager                Manages the collection of orders and provides order retrieval methods
+DeliveryManager             Manages delivery stops and provides delivery retrieval methods
 ```
+
+***
+
+### Testing
+The project uses xUnit for unit testing. To run the tests: ``` dotnet test ```
+Make sure you are in the root of the repository before running the tests.
+
+The tests are located in the GracesFlowerShop.Tests project. Order, OrderManager, and DeliveryManager classes are all tested within this project.
 
 ***
 
