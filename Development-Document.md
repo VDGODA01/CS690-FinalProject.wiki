@@ -19,9 +19,16 @@ For a visual overview of the architecture, see the [Architecture](https://github
 ```
 CS690-FinalProject/
    GracesFlowerShop/
-       Program.cs                - Main application code
-       GracesFlowerShop.csproj   - Project configuration file
-       .gitignore                - Specifies files excluded from version control
+       Program.cs                     - Main application code
+       Order.cs                       - Represents a single customer order
+       OrderManager.cs                - Manages the collection of orders
+       DeliveryManager.cs             - Manages delivery stops
+       GracesFlowerShop.csproj        - Project configuration file
+   GracesFlowerShop.Tests/
+       FlowerShopTests.cs             - Unit tests for all 3 classes
+       GracesFlowerShop.Tests.csproj  - Test project configuration file 
+   GracesFlowerShop.slnx              - Solution file
+   .gitignore                         - Specifies files excluded from version control
 ```
 
 ***
