@@ -23,6 +23,7 @@ CS690-FinalProject/
        Order.cs                       - Represents a single customer order
        OrderManager.cs                - Manages the collection of orders
        DeliveryManager.cs             - Manages delivery stops
+       InventoryManager.cs            - Manages flower inventory stock levels
        GracesFlowerShop.csproj        - Project configuration file
    GracesFlowerShop.Tests/
        FlowerShopTests.cs             - Unit tests for all 3 classes
@@ -43,11 +44,14 @@ HandleInputOrder()          Manages the full order input flow
 GetOrderType()              Handles pickup/delivery selection with input validation
 ShowScheduledDeliveries()   Displays all scheduled deliveries and stop details
 ShowPickupOrders()          Displays all pickup orders with customer and occasion details 
+ShowInventory()             Displays current flower inventory and allows manual updates
+ShowDeliveryOrders()        Displays delivery orders and flags incomplete addresses
 
    Class                                Purpose
 Order                       Represents a single customer order with properties and summary method
 OrderManager                Manages the collection of orders and provides order retrieval methods
 DeliveryManager             Manages delivery stops and provides delivery retrieval methods
+InventoryManager            Manages flower inventory stock levels
 ```
 
 ***
