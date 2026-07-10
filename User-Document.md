@@ -49,19 +49,6 @@ If there are no delivery orders yet, the count will show 0 and no details will b
 
 ***
 
-### How to Review Pickup Orders
-Select option 4 from the main menu to view all pickup orders.
-
-The app will display each pickup order with the customer name and occasion details.
-
-<img width="273" height="55" alt="image" src="https://github.com/user-attachments/assets/f1c62eb7-a19c-40a0-9659-1e61978635e8" />
-
-If there are no pickup orders yet, the app will display "No pickup orders yet."
-
-<img width="164" height="58" alt="image" src="https://github.com/user-attachments/assets/0845a1de-b6a5-4198-a001-fd8cf30bb7a8" />
-
-***
-
 ### How to Review Available Inventory
 Select option 3 from the main menu to view current flower stock levels.
 
@@ -74,6 +61,20 @@ If you would like to edit a flower's stock manually, type "Yes" when prompted an
 <img width="405" height="142" alt="image" src="https://github.com/user-attachments/assets/06d64517-44e2-4bcf-af00-1fecd126d55c" />
 
 It is important to note, the inventory automatically decreases by 1 each time an order is placed. Manually editing the inventory is an additional feature for circumstances outside of orders being placed.
+
+***
+
+### How to Review Pickup Orders
+Select option 4 from the main menu to view all pickup orders.
+
+The app will display each pickup order with the customer name and occasion details.
+
+<img width="273" height="55" alt="image" src="https://github.com/user-attachments/assets/f1c62eb7-a19c-40a0-9659-1e61978635e8" />
+
+If there are no pickup orders yet, the app will display "No pickup orders yet."
+
+<img width="164" height="58" alt="image" src="https://github.com/user-attachments/assets/0845a1de-b6a5-4198-a001-fd8cf30bb7a8" />
+
 
 ***
 
