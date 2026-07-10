@@ -60,3 +60,28 @@ If there are no pickup orders yet, the app will display "No pickup orders yet."
 
 <img width="164" height="58" alt="image" src="https://github.com/user-attachments/assets/0845a1de-b6a5-4198-a001-fd8cf30bb7a8" />
 
+***
+
+### How to Review Available Inventory
+Select option 3 from the main menu to view current flower stock levels.
+
+The app will display each flower and how many are currently in stock. You will then be asked if you would like to edit the inventory manually.
+
+<img width="409" height="137" alt="image" src="https://github.com/user-attachments/assets/97604b2f-bd8b-44f9-bfa0-522fb87b5f0a" />
+
+If you would like to edit a flower's stock manually, type "Yes" when prompted and then enter the flower name and the new quantity.
+
+<img width="405" height="142" alt="image" src="https://github.com/user-attachments/assets/06d64517-44e2-4bcf-af00-1fecd126d55c" />
+
+It is important to note, the inventory automatically decreases by 1 each time an order is placed. Manually editing the inventory is an additional feature for circumstances outside of orders being placed.
+
+***
+
+### How to Review Delivery Orders
+Select option 5 from the main menu to view all delivery orders.
+
+The app will display the total number of deliveries and the details for each one including the customer name and delivery address.
+If an address appears to be missing an apartment or suite number, the app will display a warning message so you can confirm the address isn't missing anything.
+
+<img width="527" height="112" alt="image" src="https://github.com/user-attachments/assets/ffe3d49d-6918-4123-881f-aeea6c53234b" />
+
