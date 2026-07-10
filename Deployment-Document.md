@@ -45,15 +45,3 @@ What would you like to do?
 
 Enter option number: 
 ```
-***
-
-### Troubleshooting
-If you are using Mac, you may see the following error: "invalid active developer path"
-
-If you see the following error when running git commands:
-``` xcrun: error: invalid active developer path ```
-
-Run the following command to fix it:
-``` xcode-select --install ```
-
-A popup will appear - click Install. Once complete, retry the deployment steps and the code will run successfully.
