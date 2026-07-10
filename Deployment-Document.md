@@ -19,7 +19,7 @@ Download the file called GracesFlowerShop.zip and unzip it on your local machine
 
 2. Navigate to the unzipped project folder
 ```
-cd GracesFlowerShop
+cd GracesFlowerShop/publish
 ```
 
 3. Run the application
