@@ -1,7 +1,6 @@
 ### Prerequisites
 Before running the application, make sure you have the following installed:
-* Git - https://git-scm.com/install/
-* .NET 10 SDK - https://dotnet.microsoft.com/en-us/download
+* .NET Runtime - https://dotnet.microsoft.com/en-us/download
 
 To verify .NET is installed, run the following command in your terminal:
 ``` dotnet --version ```
@@ -11,19 +10,21 @@ It should display version 10 or higher.
 ***
 
 ### Steps to Run the Application
-1. Clone the repository
-```
-git clone https://github.com/VDGODA01/CS690-FinalProject.git
-```
+1. Download the application
 
-2. Navigate to the project folder
+Go to the latest release:
+https://github.com/VDGODA01/CS690-FinalProject/releases
+
+Download the file called GracesFlowerShop.zip and unzip it on your local machine.
+
+2. Navigate to the unzipped project folder
 ```
-cd CS690-FinalProject/GracesFlowerShop
+cd GracesFlowerShop
 ```
 
 3. Run the application
 ```
-dotnet run
+dotnet GracesFlowerShop.dll
 ```
 
 The application will launch in your terminal and display the main menu.
